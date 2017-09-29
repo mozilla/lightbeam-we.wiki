@@ -1,8 +1,7 @@
 You may have noticed the migration from the _1.x_ code of Lightbeam.
 
 # Why has Lightbeam been remade
-
-Firefox 57 will remove Legacy addons which meant that we were no longer able to support our users. We took this opportunity to rewrite the addon with all the latest technology Firefox now contains.
+[Firefox 57 will remove Legacy addons](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) which meant that we were no longer able to support our users. We took this opportunity to rewrite the addon with all the latest technology Firefox now contains.
 
 # Data migration
 
@@ -18,6 +17,10 @@ We understand this is disappointing but given the huge changes in the display an
 
 # Missing features
 We have many things to fix along the way, one of them is data invalidation next as we believe the extension should only store a 30 or 60 day window into your web browsing experience. We are going to evaluate what that period of time should be and adjust accordingly.
+
+If your favourite feature is missing please let us know by raising an issue: https://github.com/mozilla/lightbeam-we/issues/new
+
+For addon support raise an discussion here: https://discourse.mozilla.org/new-topic?category_id=111&tags=lightbeam
 
 # Performance fixes
 
