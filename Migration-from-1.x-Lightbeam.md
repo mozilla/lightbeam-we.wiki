@@ -18,6 +18,13 @@ We understand this is disappointing but given the huge changes in the display an
 # Missing features
 We have many things to fix along the way, one of them is data invalidation next as we believe the extension should only store a 30 or 60 day window into your web browsing experience. We are going to evaluate what that period of time should be and adjust accordingly.
 
+We are working on:
+- [Site info](https://github.com/mozilla/lightbeam-we/issues/79)
+- [Add graph filters by time](https://github.com/mozilla/lightbeam-we/issues/130)
+- [About Lightbeam](https://github.com/mozilla/lightbeam-we/issues/128)
+
+For individual site blocking we recommend [uBlock origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) as we are not sure if core users use this feature.
+
 If your favourite feature is missing please let us know by raising an issue: https://github.com/mozilla/lightbeam-we/issues/new
 
 For addon support raise an discussion here: https://discourse.mozilla.org/new-topic?category_id=111&tags=lightbeam
