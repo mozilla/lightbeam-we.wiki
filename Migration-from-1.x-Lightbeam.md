@@ -1,7 +1,7 @@
 You may have noticed the migration from the _1.x_ code of Lightbeam.
 
 # Why has Lightbeam been remade
-[Firefox 57 will remove Legacy addons](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) which meant that we were no longer able to support our users. We took this opportunity to rewrite the addon with all the latest technology Firefox now contains.
+[Firefox 57 will remove Legacy addons](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/) which meant that we were no longer able to support our users. We took this opportunity to rewrite the addon with all the latest technology Firefox now contains. **You received the update as a priority as the previous version would stop working in November.**
 
 # Data migration
 
